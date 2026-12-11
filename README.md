@@ -83,13 +83,6 @@ You need Visual C++ 6.0. Put these files in one folder:
 Don't want tracker or OGG support? Remove the matching `#define USE_TRACKER` or
 `#define USE_VORBIS` line near the top of the source.
 
-## How it was made
-
-I wrote PouyaPlayer together with an AI assistant (Claude, by Anthropic). I chose
-what to build, tested every version on Windows 98 and later and decided what stayed,
-and the assistant wrote much of the code. I'm saying this so you know where
-it comes from.
-
 ## Credits and licenses
 
 - [dr_flac and dr_mp3](https://github.com/mackron/dr_libs) by David Reid (public domain / MIT-0)
@@ -98,6 +91,7 @@ it comes from.
 
 Full notices are in `LICENSES.txt`.
 
-PouyaPlayer itself: **[CHOOSE A LICENSE, e.g. MIT, and add a LICENSE file]**.
+Made by Peter (Pouya) Smith.
 
-Made by **[YOUR NAME]**.
+GitHub account:pouyamo2381
+LinkedIn account:pouyamo2381
