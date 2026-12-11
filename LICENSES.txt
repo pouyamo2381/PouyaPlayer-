@@ -1,0 +1,20 @@
+PouyaPlayer - third-party licenses
+==================================
+
+libxmp-lite (xmplite\)
+-----------------------
+Extended Module Player Lite
+Copyright (C) 1996-2026 Claudio Matsuoka and Hipolito Carraro Jr
+MIT license. The full text is in xmplite\README-libxmp-lite.txt and must be
+kept with any copy you distribute.
+
+stb_vorbis.c
+------------
+Ogg Vorbis audio decoder, v1.25, by Sean Barrett and contributors.
+Public domain, or MIT license, at your choice. The license text is at the
+end of stb_vorbis.c.
+
+dr_flac.h and dr_mp3.h
+----------------------
+By David Reid (mackron). Public domain, or MIT-0, at your choice.
+The license text is at the end of each file.
