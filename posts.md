@@ -24,7 +24,7 @@ associations (with undo), Unicode file names on Windows 2000 and newer.
 - No AAC / M4A / Opus, no tags, no equalizer yet
 
 Windows may warn about an unsigned program. The full source is in the repository.
-Checksum (SHA-256): **[paste it here]**
+Checksum (SHA-256): a81933d65b9a3b6983d68eff45f35088da5caa8a9534b1bd5c39932649638dfd
 
 ---
 
